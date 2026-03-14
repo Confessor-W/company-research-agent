@@ -394,4 +394,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Acknowledgments
 
 - [Tavily](https://tavily.com/) for the research API
+- [Public APIs](https://github.com/public-apis/public-apis) — A collective list of free APIs for development, useful as a reference for extending research data sources
 - All other open-source libraries and their contributors
